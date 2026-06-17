@@ -28,7 +28,7 @@ This project demonstrates how to measure distance using an HC-SR04 ultrasonic se
 4. The ECHO pin stays HIGH for the duration of the sound wave's round trip.
 5. The Arduino measures this time and converts it into distance.
 
-### **Distance Formula**
+## **Distance Formula**
 
 Distance (cm) = (Duration × 0.0343) / 2
 
