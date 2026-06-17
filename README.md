@@ -17,8 +17,8 @@ This project demonstrates how to measure distance using an HC-SR04 ultrasonic se
 | ----------- | ----------- |
 | VCC         | 5V          |
 | GND         | GND         |
-| TRIG        | D9          |
-| ECHO        | D10         |
+| TRIG        | D8          |
+| ECHO        | D9         |
 
 ## **How It Works**
 
